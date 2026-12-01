@@ -1,11 +1,11 @@
 Estado: SUCCESS
 Fuente: Alta Gracia Viva
-Fecha: 2026-11-30T09:06:09-03:00
-Días: 5
-Asignaciones: 11
-Rango: 2026-11-26 → 2026-11-30
-Warnings: 1
-Confianza: MEDIUM
+Fecha: 2026-12-01T07:12:08-03:00
+Días: 32
+Asignaciones: 80
+Rango: 2026-11-30 → 2026-12-31
+Warnings: 0
+Confianza: HIGH
 Publicado: sí
 Dataset anterior preservado: no
 Exit code: 0
