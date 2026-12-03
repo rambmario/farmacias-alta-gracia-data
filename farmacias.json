@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T09:07:51-03:00",
-  "fetchedAt": "2026-12-01T09:07:51-03:00",
+  "generatedAt": "2026-12-03T09:19:38-03:00",
+  "fetchedAt": "2026-12-03T09:19:38-03:00",
   "timezone": "America/Argentina/Cordoba",
   "dutyWindow": {
     "startLocal": "08:30",
@@ -13,30 +13,6 @@
     "url": "https://www.altagraciaviva.com.ar/farmacias-de-turno-en-alta-gracia/"
   },
   "entries": [
-    {
-      "dutyDate": "2026-11-30",
-      "pharmacyId": "farmacia-el-ceibo--av-belgrano-410",
-      "pharmacyName": "Farmacia El Ceibo",
-      "address": "Av. Belgrano 410",
-      "phoneOriginal": "3547 335685",
-      "phoneNormalized": "3547335685",
-      "latitude": null,
-      "longitude": null,
-      "source": "Alta Gracia Viva",
-      "sourceUrl": "https://www.altagraciaviva.com.ar/farmacias-de-turno-en-alta-gracia/"
-    },
-    {
-      "dutyDate": "2026-11-30",
-      "pharmacyId": "farmacia-general-paz-ii--av-del-libertador-1675",
-      "pharmacyName": "Farmacia General Paz II",
-      "address": "Av. del Libertador 1675",
-      "phoneOriginal": "3547 316603",
-      "phoneNormalized": "3547316603",
-      "latitude": null,
-      "longitude": null,
-      "source": "Alta Gracia Viva",
-      "sourceUrl": "https://www.altagraciaviva.com.ar/farmacias-de-turno-en-alta-gracia/"
-    },
     {
       "dutyDate": "2026-12-01",
       "pharmacyId": "farmacia-barrandeguy--24-de-septiembre-179",
