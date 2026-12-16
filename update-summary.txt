@@ -1,6 +1,6 @@
 Estado: SUCCESS
 Fuente: Alta Gracia Viva
-Fecha: 2026-12-16T02:26:50-03:00
+Fecha: 2026-12-16T16:48:26-03:00
 Días: 17
 Asignaciones: 43
 Rango: 2026-12-15 → 2026-12-31
